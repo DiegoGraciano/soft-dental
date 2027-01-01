@@ -1,0 +1,12 @@
+{
+  "title": "Soft-Dental",
+  "language": "es-MX",
+  "description": "Soft-Dental: clínica dental, servicios y agenda de citas.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
